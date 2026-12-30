@@ -7,6 +7,13 @@ A super simple website application that allows students to view and sign up for 
 - View all available extracurricular activities
 - Sign up for activities
 
+## Manga Maniacs
+
+Explore the fantastic stories of the most interesting characters from Japanese Manga (graphic novels).
+Meets Tuesdays at 7pm, with space for 15 participants. Find Manga Maniacs in the activity list or use the Tuesday filter.
+
+New activities are seeded when the database is empty; existing databases are not automatically updated.
+
 ## Development Guide
 
 For detailed setup and development instructions, please refer to our [Development Guide](../docs/how-to-develop.md).
