@@ -7,6 +7,13 @@ A super simple website application that allows students to view and sign up for 
 - View all available extracurricular activities
 - Sign up for activities
 
+## Activity difficulty
+
+Activities may include a `difficulty` field set to `Beginner`, `Intermediate`,
+or `Advanced` in the database. Leave it out for activities open to all levels.
+The difficulty filter's **Any Difficulty** option shows every activity, while
+**All Levels** shows only activities without a specified difficulty.
+
 ## Manga Maniacs
 
 Step into a world of daring heroes, unforgettable rivals, and epic twists as we explore Japanese manga together.
